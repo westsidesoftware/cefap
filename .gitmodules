@@ -1,0 +1,9 @@
+[submodule "cefap-web"]
+	path = cefap-web
+	url = https://github.com/westsidesoftware/cefap-web.git
+[submodule "cefap-backend"]
+	path = cefap-backend
+	url = https://github.com/westsidesoftware/cefap-backend.git
+[submodule "cefap-administration"]
+	path = cefap-administration
+	url = https://github.com/westsidesoftware/cefap-administration.git
