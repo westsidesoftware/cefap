@@ -78,3 +78,9 @@ Commits follow the Conventional Commits format in all three.
 - The pages of the site: `cefap-web/src/pages`.
 
 The READMEs mention `../cefap-documentation`: the specifications are kept in a separate repository that is not public.
+
+## License
+
+[MIT](LICENSE), copyright WestSide Software. The license covers the source code. The name, logo, photographs and texts of CEFAP Ladies Circle are not covered by it and stay the property of the association.
+
+Each repository carries the same license file.
